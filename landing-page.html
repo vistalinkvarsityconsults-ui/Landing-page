@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Study Medicine in the Philippines from Nigeria. English-taught, MDCN recognized, no ASUU strikes. VistaLink Varsity Consult helps you gain admission, get your visa, and relocate.">
+    <title>Study Medicine in the Philippines from Nigeria | VistaLink Varsity Consult</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ===== RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #333333;
+            line-height: 1.6;
+            background-color: #FFFFFF;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: #171658;
+            line-height: 1.2;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* ===== CONTAINER ===== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .container-narrow {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(135deg, #171658 0%, #1E1C6E 100%);
+            color: #FFFFFF;
+            padding: 80px 20px 60px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: #FFFFFF;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+        
+        .hero .highlight {
+            color: #FFA700;
+        }
+        
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #FFA700;
+            color: #171658;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            padding: 18px 40px;
+            border-radius: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 167, 0, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            background-color: #FF8C00;
+            box-shadow: 0 6px 20px rgba(255, 167, 0, 0.4);
+            transform: translateY(-2px);
+        }
+        
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .badge {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 15px 25px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .badge .checkmark {
+            color: #FFA700;
+            font-size: 20px;
+        }
+        
+        /* ===== SECTION STYLES ===== */
+        section {
+            padding: 80px 20px;
+        }
+        
+        .section-title {
+            font-size: 36px;
+            text-align: center;
+            margin-bottom: 15px;
+            color: #171658;
+        }
+        
+        .section-subtitle {
+            font-size: 18px;
+            text-align: center;
+            color: #666666;
+            margin-bottom: 50px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* ===== PROBLEM SECTION ===== */
+        .problem {
+            background-color: #F5F5F5;
+        }
+        
+        .problem ul {
+            list-style: none;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .problem li {
+            padding: 15px 0;
+            font-size: 17px;
+            padding-left: 40px;
+            position: relative;
+        }
+        
+        .problem li:before {
+            content: "❌";
+            position: absolute;
+            left: 0;
+            font-size: 20px;
+        }
+        
+        .problem .transition {
+            text-align: center;
+            font-size: 20px;
+            font-weight: 600;
+            color: #171658;
+            margin-top: 40px;
+        }
+        
+        /* ===== SOLUTION / BENEFITS SECTION ===== */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .benefit-card {
+            background-color: #FFFFFF;
+            border: 2px solid #FFA700;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .benefit-card:hover {
+            box-shadow: 0 8px 25px rgba(255, 167, 0, 0.2);
+            transform: translateY(-5px);
+        }
+        
+        .benefit-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        
+        .benefit-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+            color: #171658;
+        }
+        
+        .benefit-card p {
+            font-size: 15px;
+            color: #666666;
+            line-height: 1.6;
+        }
+        
+        /* ===== FOUNDER SECTION ===== */
+        .founder {
+            background-color: #171658;
+            color: #FFFFFF;
+        }
+        
+        .founder .section-title {
+            color: #FFFFFF;
+        }
+        
+        .founder .section-subtitle {
+            color: #E0E0E0;
+        }
+        
+        .founder-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            max-width: 1000px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+        
+        .founder-image {
+            flex: 0 0 250px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 4px solid #FFA700;
+        }
+        
+        .founder-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .founder-text p {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        
+        .founder-text .highlight {
+            color: #FFA700;
+            font-weight: 600;
+        }
+        
+        /* ===== PROCESS SECTION ===== */
+        .process {
+            background-color: #F5F5F5;
+        }
+        
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .step {
+            background-color: #FFFFFF;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            position: relative;
+            border: 2px solid #E0E0E0;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background-color: #FFA700;
+            color: #171658;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 auto 20px;
+        }
+        
+        .step h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .step p {
+            font-size: 15px;
+            color: #666666;
+        }
+        
+        /* ===== COST SECTION ===== */
+        .cost-breakdown {
+            max-width: 800px;
+            margin: 50px auto 0;
+            background-color: #F5F5F5;
+            padding: 40px;
+            border-radius: 12px;
+            border-left: 6px solid #FFA700;
+        }
+        
+        .cost-breakdown h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #171658;
+        }
+        
+        .cost-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #E0E0E0;
+            font-size: 16px;
+        }
+        
+        .cost-item:last-child {
+            border-bottom: none;
+            font-weight: 600;
+            font-size: 18px;
+            color: #171658;
+        }
+        
+        .cost-item span:last-child {
+            color: #FFA700;
+            font-weight: 600;
+        }
+        
+        /* ===== TESTIMONIALS SECTION ===== */
+        .testimonials {
+            background-color: #F5F5F5;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .testimonial {
+            background-color: #FFFFFF;
+            padding: 30px;
+            border-radius: 12px;
+            border-bottom: 4px solid #FFA700;
+            position: relative;
+        }
+        
+        .testimonial:before {
+            content: '"';
+            font-size: 80px;
+            color: #FFA700;
+            opacity: 0.2;
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            font-family: Georgia, serif;
+        }
+        
+        .testimonial p {
+            font-size: 15px;
+            font-style: italic;
+            color: #333333;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        
+        .testimonial-author {
+            font-weight: 700;
+            color: #FFA700;
+            font-size: 14px;
+        }
+        
+        /* ===== FAQ SECTION ===== */
+        .faq-item {
+            background-color: #FFFFFF;
+            border: 2px solid #E0E0E0;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .faq-item h3 {
+            font-size: 18px;
+            color: #171658;
+            margin-bottom: 10px;
+        }
+        
+        .faq-item p {
+            font-size: 15px;
+            color: #666666;
+            line-height: 1.7;
+        }
+        
+        /* ===== FINAL CTA SECTION ===== */
+        .final-cta {
+            background: linear-gradient(135deg, #171658 0%, #1E1C6E 100%);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        
+        .final-cta h2 {
+            font-size: 38px;
+            color: #FFFFFF;
+            margin-bottom: 20px;
+        }
+        
+        .final-cta .guarantee {
+            background-color: rgba(255, 167, 0, 0.15);
+            border: 2px solid #FFA700;
+            border-radius: 12px;
+            padding: 30px;
+            max-width: 700px;
+            margin: 40px auto;
+        }
+        
+        .final-cta .guarantee h3 {
+            color: #FFA700;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+        
+        .final-cta .guarantee p {
+            font-size: 16px;
+            line-height: 1.7;
+        }
+        
+        .urgency {
+            font-size: 18px;
+            color: #FFA700;
+            font-weight: 600;
+            margin-top: 30px;
+        }
+        
+        /* ===== FORM SECTION ===== */
+        .form-section {
+            background-color: #F5F5F5;
+            padding: 60px 20px;
+        }
+        
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #FFFFFF;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+        }
+        
+        .form-container h2 {
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 30px;
+            color: #171658;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #171658;
+            font-size: 14px;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #E0E0E0;
+            border-radius: 6px;
+            font-size: 15px;
+            font-family: 'Open Sans', sans-serif;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #FFA700;
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        
+        .submit-button {
+            width: 100%;
+            background-color: #FFA700;
+            color: #171658;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            padding: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .submit-button:hover {
+            background-color: #FF8C00;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 167, 0, 0.3);
+        }
+        
+        .privacy-note {
+            font-size: 12px;
+            color: #999999;
+            text-align: center;
+            margin-top: 15px;
+            line-height: 1.5;
+        }
+        
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #171658;
+            color: #FFFFFF;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        footer .logo {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+        
+        footer .logo .highlight {
+            color: #FFA700;
+        }
+        
+        footer p {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        
+        footer a {
+            color: #FFA700;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .social-links {
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            margin: 0 10px;
+            font-size: 24px;
+            color: #FFA700;
+            transition: color 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            color: #FF8C00;
+        }
+        
+        /* ===== MOBILE RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+            
+            .hero p {
+                font-size: 16px;
+            }
+            
+            .section-title {
+                font-size: 28px;
+            }
+            
+            .founder-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .founder-image {
+                flex: 0 0 auto;
+                max-width: 200px;
+                margin: 0 auto;
+            }
+            
+            .cta-button {
+                font-size: 16px;
+                padding: 15px 30px;
+            }
+            
+            .trust-badges {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .cost-breakdown {
+                padding: 25px;
+            }
+            
+            .form-container {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+        <div class="container">
+            <h1>Study Medicine in the <span class="highlight">Philippines</span> from Nigeria</h1>
+            <p>English-Taught. MDCN Recognized. No ASUU Strikes. Graduate On Time. VistaLink Varsity Consult helps Nigerian students gain admission, secure their visa, and relocate to study medicine in the Philippines. <strong>Our founder did it herself.</strong></p>
+            <a href="#form" class="cta-button">Book Your Free Consultation Call</a>
+            
+            <div class="trust-badges">
+                <div class="badge">
+                    <span class="checkmark">✅</span>
+                    <span>MDCN Recognized Degrees</span>
+                </div>
+                <div class="badge">
+                    <span class="checkmark">✅</span>
+                    <span>200+ Students Helped</span>
+                </div>
+                <div class="badge">
+                    <span class="checkmark">✅</span>
+                    <span>Founder Studied Medicine in Philippines</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROBLEM SECTION ===== -->
+    <section class="problem">
+        <div class="container-narrow">
+            <h2 class="section-title">You're Tired of Waiting. We Get It.</h2>
+            <ul>
+                <li>JAMB cut-off marks keep rising—you score 280 and it's still not enough</li>
+                <li>ASUU strikes steal years of your life—a 6-year program becomes 8, 9, even 10 years</li>
+                <li>Nigerian private medical schools cost ₦5M-₦10M/year—and STILL have delays</li>
+                <li>You've heard about studying abroad but don't know where to start</li>
+                <li>You're worried about scams, costs, and whether the degree will be recognized</li>
+            </ul>
+            <p class="transition">There's a better way. And we can show you exactly how.</p>
+        </div>
+    </section>
+
+    <!-- ===== SOLUTION / BENEFITS SECTION ===== -->
+    <section class="solution">
+        <div class="container">
+            <h2 class="section-title">The Philippines: Your Path to Becoming a Doctor—On Time</h2>
+            <p class="section-subtitle">Here's Why 200+ Nigerian Students Chose This Path (And Why You Should Too)</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🗣️</div>
+                    <h3>English-Taught</h3>
+                    <p>Every class, every exam, every clinical rotation in English. No language barrier.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>~₦6 Million/Year</h3>
+                    <p>Tuition + living costs comparable to (or less than) Nigerian private universities.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">📅</div>
+                    <h3>No Strikes</h3>
+                    <p>Start on time. Finish on time. No ASUU delays. Academic calendar runs like clockwork.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌍</div>
+                    <h3>Globally Recognized</h3>
+                    <p>MDCN, WHO, WDOMS recognized. Practice in Nigeria, US, UK, and more.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🩺</div>
+                    <h3>Quality Training</h3>
+                    <p>US-patterned curriculum, real hospital clinical rotations, hands-on learning.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">🇵🇭</div>
+                    <h3>Safe & Welcoming</h3>
+                    <p>Large Nigerian student community. English-speaking locals. Friendly culture.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOUNDER CREDIBILITY SECTION ===== -->
+    <section class="founder">
+        <div class="container">
+            <h2 class="section-title">Why You Can Trust Us—Our Founder Lived It</h2>
+            <p class="section-subtitle">This isn't a business we read about. It's a journey our founder experienced personally.</p>
+            
+            <div class="founder-content">
+                <div class="founder-image">
+                    <!-- REPLACE WITH ACTUAL FOUNDER IMAGE -->
+                    <img src="https://via.placeholder.com/250x300/171658/FFFFFF?text=Founder+Photo" alt="VistaLink Varsity Consult Founder">
+                </div>
+                <div class="founder-text">
+                    <p>Hi, I'm <strong class="highlight">[Founder's Name]</strong>. I'm a Nigerian doctor, and I studied medicine in the Philippines myself. I know every step of this journey—the confusion, the paperwork, the fear, the excitement, the challenges, and the victory of graduation.</p>
+                    
+                    <p>When I came back to Nigeria for my housemanship, I met doctors who graduated the same year I did—<strong class="highlight">2023</strong>. But some of them had been in the system <strong class="highlight">3 to 4 years longer</strong> than I was. They lost those years to strikes and delays. I didn't.</p>
+                    
+                    <p>One doctor even told me: <em>"The people who got admission into Nigerian medical schools the same year you started in the Philippines? They're just graduating now."</em></p>
+                    
+                    <p>That's why I started <strong class="highlight">VistaLink Varsity Consult</strong>. Not to sell you a dream—but to guide you through a real, proven path that I walked myself. We've now helped <strong>over 200 Nigerian students</strong> gain admission, secure their visa, and relocate to study medicine in the Philippines.</p>
+                    
+                    <p><a href="#form" class="cta-button">Book a Call With Our Team</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROCESS SECTION ===== -->
+    <section class="process">
+        <div class="container">
+            <h2 class="section-title">Your Journey From Confusion to Campus in 4 Simple Steps</h2>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Book a Free Consultation Call</h3>
+                    <p>Fill out the form. We'll contact you within 24 hours to schedule your call.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>We Assess Your Profile</h3>
+                    <p>We review your WAEC results, budget, and timeline. We recommend the best schools for you.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>We Handle the Process</h3>
+                    <p>Application, document authentication, admission, visa—we guide you through every step.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>You Travel & Start Medical School</h3>
+                    <p>Settle in, attend orientation, and begin your journey to becoming a doctor.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#form" class="cta-button">Start Your Journey—Book Your Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COST SECTION ===== -->
+    <section class="cost">
+        <div class="container">
+            <h2 class="section-title">Let's Talk About Money (Because You Deserve to Know)</h2>
+            <p class="section-subtitle">We know cost is a major concern. Here's the honest breakdown:</p>
+            
+            <div class="cost-breakdown">
+                <h3>Estimated Annual Cost (Per Year)</h3>
+                <div class="cost-item">
+                    <span>Tuition</span>
+                    <span>~₦6,000,000</span>
+                </div>
+                <div class="cost-item">
+                    <span>Accommodation</span>
+                    <span>₦1,800,000 - ₦6,000,000</span>
+                </div>
+                <div class="cost-item">
+                    <span>Food & Living Expenses</span>
+                    <span>₦1,800,000 - ₦5,500,000</span>
+                </div>
+                <div class="cost-item">
+                    <span><strong>Total Estimated Cost/Year</strong></span>
+                    <span><strong>₦9.6M - ₦17.5M</strong></span>
+                </div>
+            </div>
+            
+            <p style="text-align: center; margin-top: 30px; font-size: 16px; max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.8;">
+                Compare that to Nigerian private medical schools charging ₦5M-₦10M per year—<strong style="color: #FFA700;">with strikes that add 2-4 extra years</strong>. The Philippines is not just affordable. <strong>It's smart.</strong>
+            </p>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="#form" class="cta-button">Get a Personalized Cost Estimate</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS SECTION ===== -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Don't Just Take Our Word For It</h2>
+            <p class="section-subtitle">Here's what Nigerian students who made the move are saying:</p>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"I was scared at first, but VistaLink walked me through every single step. I'm now in my third year and I've never regretted this decision. No strikes. No drama. Just medical school."</p>
+                    <div class="testimonial-author">— Chidinma A., Anambra State<br>Year 3, Cebu</div>
+                </div>
+                
+                <div class="testimonial">
+                    <p>"Before I found VistaLink, I almost paid ₦1.5 million to a fake agent. VistaLink was transparent, patient, and professional. They guided me step by step. Now I'm studying in Manila."</p>
+                    <div class="testimonial-author">— Chinedu O., Lagos State<br>Year 2, Manila</div>
+                </div>
+                
+                <div class="testimonial">
+                    <p>"As a parent, my biggest fear was sending my daughter abroad. VistaLink answered every question I had. They gave us a realistic budget and even connected us with other Nigerian parents. That gave me peace of mind."</p>
+                    <div class="testimonial-author">— Mrs. Adebayo, Oyo State<br>Parent of Current Student</div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#form" class="cta-button">Join 200+ Students Who Made the Move</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ SECTION ===== -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Your Questions, Answered</h2>
+            <p class="section-subtitle">We know you have concerns. Let's address them honestly.</p>
+            
+            <div class="faq-item">
+                <h3>Is the Philippine medical degree recognized in Nigeria?</h3>
+                <p>Yes. Philippine medical schools that are recognized by CHED (Commission on Higher Education) produce graduates who are eligible to take the MDCN (Medical and Dental Council of Nigeria) licensing exam. Once you pass the MDCN exam, you can practice medicine in Nigeria just like any graduate from a Nigerian medical school.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Is it safe for Nigerian students?</h3>
+                <p>Yes. The Philippines is a welcoming country with a large and growing Nigerian student community. Filipinos are known for their hospitality. Major university cities like Manila, Cebu, and Davao are safe, and many Nigerian students report feeling at home there.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Can I study medicine in the Philippines without JAMB?</h3>
+                <p>Yes. Philippine universities do not require JAMB scores. Your admission is based primarily on your WAEC/NECO results (5 credits including English, Math, Biology, Chemistry, and Physics) along with other required documents.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>How long does the entire process take?</h3>
+                <p>From application to arrival, the process typically takes 3 to 8 months, depending on how quickly you gather your documents, the school's processing time, and the visa timeline. Students who start early and have their documents in order tend to have a smoother, faster process.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>What if I already have a bachelor's degree from Nigeria?</h3>
+                <p>Great question! If you hold a bachelor's degree in a science-related field from a recognized Nigerian university, you may be eligible to skip the pre-med stage and apply directly to the MD program. This depends on whether your degree included the required prerequisite courses and the specific medical school's policies. We assess this during your consultation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FINAL CTA SECTION ===== -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Your Future Doesn't Have to Wait—But This Offer Might</h2>
+            
+            <div class="guarantee">
+                <h3>🔒 Our Guarantee to You</h3>
+                <p>The consultation has a small fee—but if you decide to move forward with any of our packages, <strong style="color: #FFA700;">that fee is fully refunded</strong>. You literally risk nothing.</p>
+                <p style="margin-top: 15px;">The only risk is waiting and missing your window.</p>
+            </div>
+            
+            <p style="font-size: 18px; line-height: 1.8; max-width: 700px; margin: 0 auto 30px;">
+                We only take a <strong style="color: #FFA700;">limited number of students per intake</strong>. The next Philippine medical school intake is approaching. If you miss this window, you wait another 6 months.
+            </p>
+            
+            <a href="#form" class="cta-button">Book Your Free Consultation Call Now</a>
+            
+            <p class="urgency">⏰ Intake closing soon. Limited consultation slots available this month.</p>
+        </div>
+    </section>
+
+    <!-- ===== FORM SECTION ===== -->
+    <section id="form" class="form-section">
+        <div class="form-container">
+            <h2>📞 Book Your Free Consultation Call</h2>
+            
+            <!-- 
+            IMPORTANT: Replace the action URL below with your actual form handler.
+            Options:
+            - Google Forms embed
+            - Typeform
+            - Your CRM's form endpoint (e.g., Systeme.io, HubSpot, ActiveCampaign)
+            - A server-side script that emails you the form data
+            -->
+            
+            <form action="YOUR_FORM_HANDLER_URL_HERE" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="whatsapp">WhatsApp Number</label>
+                    <input type="tel" id="whatsapp" name="whatsapp" placeholder="Same as phone number if applicable">
+                </div>
+                
+                <div class="form-group">
+                    <label for="waec">Do you have 5 O'Level credits (including English, Math, Biology, Chemistry, Physics)? *</label>
+                    <select id="waec" name="waec" required>
+                        <option value="">-- Select --</option>
+                        <option value="yes">Yes, I have all 5 credits</option>
+                        <option value="pending">I'm still awaiting results</option>
+                        <option value="no">No, I don't have all 5 credits yet</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Tell us briefly about your situation (Optional)</label>
+                    <textarea id="message" name="message" placeholder="E.g., 'I just finished secondary school and want to start medicine next year' or 'I already have a degree and want to apply directly to MD program'"></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Book My Consultation Call</button>
+                
+                <p class="privacy-note">🔒 Your information is 100% confidential. We will never share your details with third parties. By submitting this form, you agree to be contacted by VistaLink Varsity Consult regarding your consultation.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="logo">
+                <span class="highlight">VistaLink</span> Varsity Consult
+            </div>
+            <p>Guiding Nigerian Students to World-Class Medical Education</p>
+            <p>Email: <a href="mailto:info@vistalinkvarsity.com">info@vistalinkvarsity.com</a></p>
+            <p>WhatsApp: <a href="https://wa.me/2348123456789">+234 812 345 6789</a></p>
+            
+            <div class="social-links">
+                <a href="https://instagram.com/vistalinkvarsityconsult" target="_blank" title="Instagram">📷</a>
+                <a href="https://facebook.com/vistalinkvarsityconsult" target="_blank" title="Facebook">📘</a>
+                <a href="https://twitter.com/vistalinkvarsity" target="_blank" title="Twitter">🐦</a>
+            </div>
+            
+            <p style="margin-top: 30px; font-size: 12px; color: #999999;">&copy; 2026 VistaLink Varsity Consult. All Rights Reserved. | <a href="/privacy-policy">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
